@@ -32,10 +32,10 @@ public class WorkOrdessr extends BaseClass {
 			wo1.AddNewWorkOrder();
 			Thread.sleep(longWait);
 			wo1.SelectClient();
-			Thread.sleep(shortWait);
+			Thread.sleep(longWait);
 			wo1.SelectJob();
 			Thread.sleep(shortWait);
-			wo1.selectJobOption("DHR#009 - Testing fg aiwon");
+			wo1.selectJobOption("DHDFH - dgdsfg");
 			Thread.sleep(shortWait);
 			wo1.PackageName("Automation Package");
 			Thread.sleep(shortWait);

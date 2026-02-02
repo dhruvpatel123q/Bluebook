@@ -57,9 +57,9 @@ function toggleAllBoxes() {
 <tr>
 <td>Tests passed/Failed/Skipped:</td><td>0/1/0</td>
 </tr><tr>
-<td>Started on:</td><td>Tue Jan 13 18:30:51 IST 2026</td>
+<td>Started on:</td><td>Fri Jan 30 14:03:09 IST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>50 seconds (50252 ms)</td>
+<tr><td>Total time:</td><td>27 seconds (27987 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -76,16 +76,16 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='TestCases.WorkOrdessr.WorkOrderPageTest()'><b>WorkOrderPageTest</b><br>Test class: TestCases.WorkOrdessr</td>
-<td><div><pre>org.openqa.selenium.ElementNotInteractableException: element not interactable
-  (Session info: chrome=143.0.7499.193)
+<td title='TestCases.PO_Invoices.GeneratePo_Invoice_NoClient()'><b>GeneratePo_Invoice_NoClient</b><br>Test class: TestCases.PO_Invoices</td>
+<td><div><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;input autocomplete=&quot;off&quot; placeholder=&quot;Select Job ID&quot; id=&quot;dx_dx-ad25b4ba-2842-2b74-3a05-492fba4054ca_JobId&quot; class=&quot;dx-texteditor-input&quot; aria-haspopup=&quot;listbox&quot; aria-autocomplete=&quot;none&quot; role=&quot;combobox&quot; type=&quot;text&quot; spellcheck=&quot;false&quot; tabindex=&quot;-1&quot; aria-disabled=&quot;true&quot; disabled=&quot;&quot; aria-expanded=&quot;false&quot; aria-required=&quot;true&quot; style=&quot;min-height: 0px;&quot;&gt; is not clickable at point (475, 312). Other element would receive the click: &lt;div class=&quot;dx-field-item-content dx-field-item-content-location-bottom&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=144.0.7559.97)
 Build info: version: &apos;4.32.0&apos;, revision: &apos;d17c8aa950&apos;
 System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.12&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [90e2490e0a40eb099a881b4fd42e4c38, clickElement {id=f.2550AAF6A9C0A46C3C991EC50D0E20AB.d.0F6D3DD224D6A29421B527877851DBEE.e.126}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\IPS-64\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58647}, goog:processID: 16984, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58647/devtoo..., se:cdpVersion: 143.0.7499.193, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on windows (90e2490e0a40eb099a881b4fd42e4c38)] -&gt; xpath: //div[@role=&apos;button&apos;]//span[normalize-space()=&apos;View&apos;]]
-Session ID: 90e2490e0a40eb099a881b4fd42e4c38
+Command: [c0672d4b34f6ac7f45a8456e37082fea, clickElement {id=f.4C13123FBDA15B3C5ADDB4241487B8FB.d.A468F7C9048931464518CB1B92B15628.e.111}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.97, chrome: {chromedriverVersion: 144.0.7559.109 (6a8d5e49388..., userDataDir: C:\Users\IPS-64\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56888}, goog:processID: 5932, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56888/devtoo..., se:cdpVersion: 144.0.7559.97, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (c0672d4b34f6ac7f45a8456e37082fea)] -&gt; xpath: //input[@placeholder=&apos;Select Job ID&apos;]]
+Session ID: c0672d4b34f6ac7f45a8456e37082fea
 	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
 	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
 	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
@@ -106,8 +106,8 @@ Session ID: 90e2490e0a40eb099a881b4fd42e4c38
 	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
 	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
 	at jdk.proxy2/jdk.proxy2.$Proxy12.click(Unknown Source)
-	at PageObject.WorkOrder.ViewButton(WorkOrder.java:151)
-	at TestCases.WorkOrdessr.WorkOrderPageTest(WorkOrdessr.java:47)
+	at PageObject.Po_Invoice.selectJobID(Po_Invoice.java:142)
+	at TestCases.PO_Invoices.GeneratePo_Invoice_NoClient(PO_Invoices.java:140)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -136,16 +136,16 @@ Session ID: 90e2490e0a40eb099a881b4fd42e4c38
 	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-</pre></div><a href='#' onClick='toggleBox("stack-trace1584918772", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1584918772'><pre>org.openqa.selenium.ElementNotInteractableException: element not interactable
-  (Session info: chrome=143.0.7499.193)
+</pre></div><a href='#' onClick='toggleBox("stack-trace216376974", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace216376974'><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;input autocomplete=&quot;off&quot; placeholder=&quot;Select Job ID&quot; id=&quot;dx_dx-ad25b4ba-2842-2b74-3a05-492fba4054ca_JobId&quot; class=&quot;dx-texteditor-input&quot; aria-haspopup=&quot;listbox&quot; aria-autocomplete=&quot;none&quot; role=&quot;combobox&quot; type=&quot;text&quot; spellcheck=&quot;false&quot; tabindex=&quot;-1&quot; aria-disabled=&quot;true&quot; disabled=&quot;&quot; aria-expanded=&quot;false&quot; aria-required=&quot;true&quot; style=&quot;min-height: 0px;&quot;&gt; is not clickable at point (475, 312). Other element would receive the click: &lt;div class=&quot;dx-field-item-content dx-field-item-content-location-bottom&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=144.0.7559.97)
 Build info: version: &apos;4.32.0&apos;, revision: &apos;d17c8aa950&apos;
 System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.12&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [90e2490e0a40eb099a881b4fd42e4c38, clickElement {id=f.2550AAF6A9C0A46C3C991EC50D0E20AB.d.0F6D3DD224D6A29421B527877851DBEE.e.126}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\IPS-64\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58647}, goog:processID: 16984, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58647/devtoo..., se:cdpVersion: 143.0.7499.193, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on windows (90e2490e0a40eb099a881b4fd42e4c38)] -&gt; xpath: //div[@role=&apos;button&apos;]//span[normalize-space()=&apos;View&apos;]]
-Session ID: 90e2490e0a40eb099a881b4fd42e4c38
+Command: [c0672d4b34f6ac7f45a8456e37082fea, clickElement {id=f.4C13123FBDA15B3C5ADDB4241487B8FB.d.A468F7C9048931464518CB1B92B15628.e.111}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.97, chrome: {chromedriverVersion: 144.0.7559.109 (6a8d5e49388..., userDataDir: C:\Users\IPS-64\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56888}, goog:processID: 5932, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56888/devtoo..., se:cdpVersion: 144.0.7559.97, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (c0672d4b34f6ac7f45a8456e37082fea)] -&gt; xpath: //input[@placeholder=&apos;Select Job ID&apos;]]
+Session ID: c0672d4b34f6ac7f45a8456e37082fea
 	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
 	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
 	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
@@ -166,8 +166,8 @@ Session ID: 90e2490e0a40eb099a881b4fd42e4c38
 	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
 	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
 	at jdk.proxy2/jdk.proxy2.$Proxy12.click(Unknown Source)
-	at PageObject.WorkOrder.ViewButton(WorkOrder.java:151)
-	at TestCases.WorkOrdessr.WorkOrderPageTest(WorkOrdessr.java:47)
+	at PageObject.Po_Invoice.selectJobID(Po_Invoice.java:142)
+	at TestCases.PO_Invoices.GeneratePo_Invoice_NoClient(PO_Invoices.java:140)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -197,8 +197,8 @@ Session ID: 90e2490e0a40eb099a881b4fd42e4c38
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 </pre></div></td>
-<td>47</td>
-<td>TestCases.WorkOrdessr@22ff4249</td></tr>
+<td>25</td>
+<td>TestCases.PO_Invoices@6150c3ec</td></tr>
 </table><p>
 </body>
 </html>

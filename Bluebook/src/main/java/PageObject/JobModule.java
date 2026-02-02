@@ -143,21 +143,22 @@ public class JobModule extends BasePage {
 
 	public void selectJob(String jobCode) {
 
-		String jobName = getJobName(jobCode);
+	    String jobName = getJobName(jobCode);
 
-		if (jobName == null) {
-			System.out.println("Job code not found: " + jobCode);
-			return;
-		}
+	    if (jobName == null) {
+	        throw new RuntimeException("❌ Job code not found in mapping: " + jobCode);
+	    }
 
-		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+	    WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(15));
 
-		By jobLocator = By.xpath("//div[contains(normalize-space(text()), '" + jobName + "')]");
+	    By jobLocator = By.xpath(
+	        "//div[contains(normalize-space(.), '" + jobName + "')]"
+	    );
 
-		WebElement jobElement = wait.until(ExpectedConditions.elementToBeClickable(jobLocator));
+	    WebElement jobElement = wait.until(ExpectedConditions.visibilityOfElementLocated(jobLocator));
+	    wait.until(ExpectedConditions.elementToBeClickable(jobElement)).click();
 
-		jobElement.click();
-		System.out.println("Clicked on Job: " + jobName);
+	    System.out.println("✅ Clicked on Job: " + jobName);
 	}
 
 	private String getJobName(String jobCode) {
@@ -182,8 +183,8 @@ public class JobModule extends BasePage {
 			return "Test719QWe";
 		case "617":
 			return "MESHWA617QWe";
-		case "449":
-			return "DHRUV449QWe";
+		case "230":
+			return "Thor is Wick";
 
 		default:
 			return null;

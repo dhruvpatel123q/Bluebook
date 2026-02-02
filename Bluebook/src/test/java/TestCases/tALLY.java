@@ -12,20 +12,17 @@ public class tALLY extends BaseClass {
 
 	@Test
 	public void testAddMailCodes() throws InterruptedException {
-		
-		
+
 		final int shortWait = 2000;
 		final int longWait = 5000;
-		
 
 		Login l1 = new Login(driver);
 
-		l1.User("supermario321q@yopmail.com");
+		l1.User("shubhamg@itpathsolutions.com");
 		Thread.sleep(shortWait);
 		l1.Passwords("AdminUser@123");
 		l1.Login_Button();
 		Thread.sleep(longWait);
-		
 
 		Tallies tallies = new Tallies(driver);
 		tallies.TalliesDropdown();
@@ -34,7 +31,7 @@ public class tALLY extends BaseClass {
 		Thread.sleep(longWait);
 		tallies.AddNewBatch();
 		Thread.sleep(shortWait);
-		tallies.SelectClient("Tuesday");
+		tallies.SelectClient("230 - Thor is Wick");
 		Thread.sleep(shortWait);
 		tallies.SelectDay();
 		Thread.sleep(shortWait);
@@ -50,5 +47,4 @@ public class tALLY extends BaseClass {
 		tallies.fillMailRows(mailCodes);
 	}
 
-	
 }

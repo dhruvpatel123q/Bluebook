@@ -1,39 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="1" total="2" passed="0" failed="1" skipped="0">
+<testng-results ignored="3" total="4" passed="0" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-01-13T18:30:51 IST" name="Default suite" finished-at="2026-01-13T18:31:41 IST" duration-ms="50252">
+  <suite started-at="2026-01-30T14:03:09 IST" name="Default suite" finished-at="2026-01-30T14:03:37 IST" duration-ms="27987">
     <groups>
     </groups>
-    <test started-at="2026-01-13T18:30:51 IST" name="Default test" finished-at="2026-01-13T18:31:41 IST" duration-ms="50252">
-      <class name="TestCases.WorkOrdessr">
-        <test-method is-config="true" signature="setup()[pri:0, instance:TestCases.WorkOrdessr@22ff4249]" started-at="2026-01-13T18:30:51 IST" name="setup" finished-at="2026-01-13T18:30:53 IST" duration-ms="2716" status="PASS">
+    <test started-at="2026-01-30T14:03:09 IST" name="Default test" finished-at="2026-01-30T14:03:37 IST" duration-ms="27987">
+      <class name="TestCases.PO_Invoices">
+        <test-method is-config="true" signature="setup()[pri:0, instance:TestCases.PO_Invoices@6150c3ec]" started-at="2026-01-30T14:03:09 IST" name="setup" finished-at="2026-01-30T14:03:12 IST" duration-ms="2699" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="WorkOrderPageTest()[pri:0, instance:TestCases.WorkOrdessr@22ff4249]" started-at="2026-01-13T18:30:53 IST" name="WorkOrderPageTest" finished-at="2026-01-13T18:31:41 IST" duration-ms="47473" status="FAIL">
-          <exception class="org.openqa.selenium.ElementNotInteractableException">
+        <test-method signature="GeneratePo_Invoice_NoClient()[pri:2, instance:TestCases.PO_Invoices@6150c3ec]" started-at="2026-01-30T14:03:12 IST" name="GeneratePo_Invoice_NoClient" finished-at="2026-01-30T14:03:37 IST" duration-ms="25225" status="FAIL">
+          <exception class="org.openqa.selenium.ElementClickInterceptedException">
             <message>
-              <![CDATA[element not interactable
-  (Session info: chrome=143.0.7499.193)
+              <![CDATA[element click intercepted: Element <input autocomplete="off" placeholder="Select Job ID" id="dx_dx-ad25b4ba-2842-2b74-3a05-492fba4054ca_JobId" class="dx-texteditor-input" aria-haspopup="listbox" aria-autocomplete="none" role="combobox" type="text" spellcheck="false" tabindex="-1" aria-disabled="true" disabled="" aria-expanded="false" aria-required="true" style="min-height: 0px;"> is not clickable at point (475, 312). Other element would receive the click: <div class="dx-field-item-content dx-field-item-content-location-bottom">...</div>
+  (Session info: chrome=144.0.7559.97)
 Build info: version: '4.32.0', revision: 'd17c8aa950'
 System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [90e2490e0a40eb099a881b4fd42e4c38, clickElement {id=f.2550AAF6A9C0A46C3C991EC50D0E20AB.d.0F6D3DD224D6A29421B527877851DBEE.e.126}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\IPS-64\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58647}, goog:processID: 16984, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58647/devtoo..., se:cdpVersion: 143.0.7499.193, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on windows (90e2490e0a40eb099a881b4fd42e4c38)] -> xpath: //div[@role='button']//span[normalize-space()='View']]
-Session ID: 90e2490e0a40eb099a881b4fd42e4c38]]>
+Command: [c0672d4b34f6ac7f45a8456e37082fea, clickElement {id=f.4C13123FBDA15B3C5ADDB4241487B8FB.d.A468F7C9048931464518CB1B92B15628.e.111}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.97, chrome: {chromedriverVersion: 144.0.7559.109 (6a8d5e49388..., userDataDir: C:\Users\IPS-64\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56888}, goog:processID: 5932, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56888/devtoo..., se:cdpVersion: 144.0.7559.97, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (c0672d4b34f6ac7f45a8456e37082fea)] -> xpath: //input[@placeholder='Select Job ID']]
+Session ID: c0672d4b34f6ac7f45a8456e37082fea]]>
             </message>
             <full-stacktrace>
-              <![CDATA[org.openqa.selenium.ElementNotInteractableException: element not interactable
-  (Session info: chrome=143.0.7499.193)
+              <![CDATA[org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <input autocomplete="off" placeholder="Select Job ID" id="dx_dx-ad25b4ba-2842-2b74-3a05-492fba4054ca_JobId" class="dx-texteditor-input" aria-haspopup="listbox" aria-autocomplete="none" role="combobox" type="text" spellcheck="false" tabindex="-1" aria-disabled="true" disabled="" aria-expanded="false" aria-required="true" style="min-height: 0px;"> is not clickable at point (475, 312). Other element would receive the click: <div class="dx-field-item-content dx-field-item-content-location-bottom">...</div>
+  (Session info: chrome=144.0.7559.97)
 Build info: version: '4.32.0', revision: 'd17c8aa950'
 System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [90e2490e0a40eb099a881b4fd42e4c38, clickElement {id=f.2550AAF6A9C0A46C3C991EC50D0E20AB.d.0F6D3DD224D6A29421B527877851DBEE.e.126}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\IPS-64\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58647}, goog:processID: 16984, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58647/devtoo..., se:cdpVersion: 143.0.7499.193, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on windows (90e2490e0a40eb099a881b4fd42e4c38)] -> xpath: //div[@role='button']//span[normalize-space()='View']]
-Session ID: 90e2490e0a40eb099a881b4fd42e4c38
+Command: [c0672d4b34f6ac7f45a8456e37082fea, clickElement {id=f.4C13123FBDA15B3C5ADDB4241487B8FB.d.A468F7C9048931464518CB1B92B15628.e.111}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.97, chrome: {chromedriverVersion: 144.0.7559.109 (6a8d5e49388..., userDataDir: C:\Users\IPS-64\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56888}, goog:processID: 5932, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56888/devtoo..., se:cdpVersion: 144.0.7559.97, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (c0672d4b34f6ac7f45a8456e37082fea)] -> xpath: //input[@placeholder='Select Job ID']]
+Session ID: c0672d4b34f6ac7f45a8456e37082fea
 at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
 at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
 at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
@@ -54,8 +54,8 @@ at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(Delegating
 at java.base/java.lang.reflect.Method.invoke(Method.java:568)
 at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
 at jdk.proxy2/jdk.proxy2.$Proxy12.click(Unknown Source)
-at PageObject.WorkOrder.ViewButton(WorkOrder.java:151)
-at TestCases.WorkOrdessr.WorkOrderPageTest(WorkOrdessr.java:47)
+at PageObject.Po_Invoice.selectJobID(Po_Invoice.java:142)
+at TestCases.PO_Invoices.GeneratePo_Invoice_NoClient(PO_Invoices.java:140)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -86,15 +86,15 @@ at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 ]]>
             </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.ElementNotInteractableException -->
+          </exception> <!-- org.openqa.selenium.ElementClickInterceptedException -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- WorkOrderPageTest -->
-        <test-method is-config="true" signature="teardown()[pri:0, instance:TestCases.WorkOrdessr@22ff4249]" started-at="2026-01-13T18:31:41 IST" name="teardown" finished-at="2026-01-13T18:31:41 IST" duration-ms="0" status="PASS">
+        </test-method> <!-- GeneratePo_Invoice_NoClient -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:TestCases.PO_Invoices@6150c3ec]" started-at="2026-01-30T14:03:37 IST" name="teardown" finished-at="2026-01-30T14:03:37 IST" duration-ms="1" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- teardown -->
-      </class> <!-- TestCases.WorkOrdessr -->
+      </class> <!-- TestCases.PO_Invoices -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

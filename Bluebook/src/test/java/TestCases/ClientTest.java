@@ -30,7 +30,7 @@ public class ClientTest extends BaseClass {
 		int randonnumber = new Random().nextInt(1000);
 		c1.ClientID(randonnumber);
 		Thread.sleep(1000);
-		c1.Clientname("SHUBHAM" + randonnumber + "QWe");
+		c1.Clientname("John" + randonnumber + "Does");
 		Thread.sleep(1000);
 		c1.ContactNumber(randonnumber + 254854);
 		Thread.sleep(1000);
@@ -54,7 +54,7 @@ public class ClientTest extends BaseClass {
 		Thread.sleep(1000);
 		c1.ProjectType();
 		Thread.sleep(1000);
-		c1.internalNameInput("Test5432");
+		c1.internalNameInput("John Doe");
 		Thread.sleep(1000);
 		c1.WMCode("6584");
 		Thread.sleep(1000);

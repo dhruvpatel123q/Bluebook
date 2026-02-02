@@ -3,13 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="TestCases.WorkOrdessr">
+      <class name="TestCases.PO_Invoices">
         <methods>
+          <include name="GeneratePo_Invoice_NoClient"/>
           <include name="setup"/>
           <include name="teardown"/>
-          <include name="WorkOrderPageTest"/>
         </methods>
-      </class> <!-- TestCases.WorkOrdessr -->
+      </class> <!-- TestCases.PO_Invoices -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
